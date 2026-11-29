@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.52.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -114,12 +114,14 @@ module ListoDelivery
       #
       # POST /v1/deliveries/{delivery_id}/retries
       # @param delivery_id [String]
+      # @param body [Hash, nil] request body (also accepted as keywords)
       # @return [Models::Delivery]
       # @raise [ListoDelivery::Error]
-      def retry(delivery_id)
+      def retry(delivery_id, body = nil, **fields)
         @client.execute(
           "POST",
           "/v1/deliveries/#{Util.segment(delivery_id)}/retries",
+          body: Util.body(body, fields),
           model: Models::Delivery
         )
       end

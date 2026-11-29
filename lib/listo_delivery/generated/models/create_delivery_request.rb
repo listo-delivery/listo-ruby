@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.52.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -68,7 +68,7 @@ module ListoDelivery
         read("business_fee_cap_cents")
       end
 
-      # A tip for the courier, in centavos, up to 100000.
+      # A tip for the courier, in centavos, from 0 to 100000.
       # @return [Integer, nil]
       def tip_cents
         read("tip_cents")

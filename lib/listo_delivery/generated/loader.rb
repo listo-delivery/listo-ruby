@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.52.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 require_relative "api_version"
@@ -46,6 +46,7 @@ require_relative "models/request_log"
 require_relative "models/request_log_detail"
 require_relative "models/request_log_list"
 require_relative "models/reschedule_delivery_request"
+require_relative "models/retry_delivery_request"
 require_relative "models/same_day_terms"
 require_relative "models/send_test_webhook_request"
 require_relative "models/store"
