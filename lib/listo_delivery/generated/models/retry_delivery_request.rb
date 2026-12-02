@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.54.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -8,13 +8,13 @@ module ListoDelivery
     # Optional.
     class RetryDeliveryRequest < Model
       TYPES = {
-        "tip_cents" => nil
+        "incentive_cents" => nil
       }.freeze
 
-      # The courier tip of the new attempt, in centavos, from 0 to 100000.
+      # The courier incentive of the new attempt, in centavos, from 0 to 100000.
       # @return [Integer, nil]
-      def tip_cents
-        read("tip_cents")
+      def incentive_cents
+        read("incentive_cents")
       end
     end
   end

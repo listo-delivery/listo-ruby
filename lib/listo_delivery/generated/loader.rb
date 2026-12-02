@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.54.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 require_relative "api_version"
@@ -62,6 +62,7 @@ require_relative "models/webhook_event_envelope"
 require_relative "models/withdrawal"
 require_relative "models/withdrawal_list"
 require_relative "models/withdrawal_updated_event"
+ListoDelivery::Models::DeliverySnapshot = ListoDelivery::Models::Delivery
 require_relative "resources/balance"
 require_relative "resources/card_onboarding"
 require_relative "resources/connect_requests"

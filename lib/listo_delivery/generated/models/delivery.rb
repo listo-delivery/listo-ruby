@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.54.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -20,6 +20,7 @@ module ListoDelivery
         "fee_cents" => nil,
         "business_fee_cents" => nil,
         "customer_fee_cents" => nil,
+        "incentive_cents" => nil,
         "tip_cents" => nil,
         "order_protection_cents" => nil,
         "currency" => nil,
@@ -128,7 +129,13 @@ module ListoDelivery
         read("customer_fee_cents")
       end
 
-      # The courier tip you sent on this delivery, paid to the courier and passed on at cost with no margin taken.
+      # The incentive you paid for the courier of this delivery, in Mexican peso cents.
+      # @return [Integer]
+      def incentive_cents
+        read("incentive_cents")
+      end
+
+      # The customer's tip for the courier, in Mexican peso cents: what your own checkout collected and you sent on this delivery.
       # @return [Integer]
       def tip_cents
         read("tip_cents")

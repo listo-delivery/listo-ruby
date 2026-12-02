@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.53.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.54.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -15,6 +15,7 @@ module ListoDelivery
         "order_value_cents" => nil,
         "business_fee_share" => nil,
         "business_fee_cap_cents" => nil,
+        "incentive_cents" => nil,
         "tip_cents" => nil,
         "dropoff" => ["model", "CreateDeliveryRequest::Dropoff"],
         "handoff" => nil,
@@ -68,7 +69,13 @@ module ListoDelivery
         read("business_fee_cap_cents")
       end
 
-      # A tip for the courier, in centavos, from 0 to 100000.
+      # An incentive for the courier, in centavos, from 0 to 100000.
+      # @return [Integer, nil]
+      def incentive_cents
+        read("incentive_cents")
+      end
+
+      # The tip your customer chose to leave the courier, in centavos, from 0 to 100000.
       # @return [Integer, nil]
       def tip_cents
         read("tip_cents")
