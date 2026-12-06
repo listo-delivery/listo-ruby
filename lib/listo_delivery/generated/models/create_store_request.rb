@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.56.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -20,7 +20,8 @@ module ListoDelivery
         "access_tier" => nil,
         "markup_cents" => nil,
         "external_id" => nil,
-        "owner_email" => nil
+        "owner_email" => nil,
+        "branch_of" => nil
       }.freeze
 
       # @return [String]
@@ -98,6 +99,12 @@ module ListoDelivery
       # @return [String, nil]
       def owner_email
         read("owner_email")
+      end
+
+      # The `st_` id of one of your stores, in the mode of your key.
+      # @return [String, nil]
+      def branch_of
+        read("branch_of")
       end
     end
   end

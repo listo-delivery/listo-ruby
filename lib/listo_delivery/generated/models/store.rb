@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.56.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -9,6 +9,7 @@ module ListoDelivery
     class Store < Model
       TYPES = {
         "id" => nil,
+        "branch_of" => nil,
         "external_id" => nil,
         "name" => nil,
         "phone" => nil,
@@ -35,6 +36,12 @@ module ListoDelivery
       # @return [String]
       def id
         read("id")
+      end
+
+      # When this store shares an account with other stores of yours, the `st_` id of the first of them (the one with the lowest id); `null` for...
+      # @return [String, nil]
+      def branch_of
+        read("branch_of")
       end
 
       # Your own reference for this location, if you sent one.
@@ -94,7 +101,7 @@ module ListoDelivery
       end
 
       # Which shape this store's default split has, and therefore which of the two fields above and below is in force.
-      # One of: "percent", "business_amount", "customer_amount".
+      # One of: "percent", "business_amount", "customer_amount", "distance".
       # @return [String]
       def default_fee_split_mode
         read("default_fee_split_mode")

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.56.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 require_relative "api_version"
@@ -53,6 +53,7 @@ require_relative "models/store"
 require_relative "models/store_add_on"
 require_relative "models/store_balance"
 require_relative "models/store_connected_event"
+require_relative "models/store_event_data"
 require_relative "models/store_list"
 require_relative "models/store_updated_event"
 require_relative "models/update_store_request"

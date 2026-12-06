@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.56.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -11,10 +11,10 @@ module ListoDelivery
         "created_at" => nil,
         "test" => nil,
         "type" => nil,
-        "data" => ["model", "Store"]
+        "data" => ["model", "StoreEventData"]
       }.freeze
 
-      # @return [Models::Store]
+      # @return [Models::StoreEventData]
       def data
         read("data")
       end
