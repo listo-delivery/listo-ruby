@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.58.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -13,7 +13,8 @@ module ListoDelivery
         "param" => nil,
         "retryable" => nil,
         "doc_url" => nil,
-        "request_id" => nil
+        "request_id" => nil,
+        "details" => ["model", "Error::Details"]
       }.freeze
 
       # A stable, machine-readable name for what went wrong, such as `validation_failed`, `not_found` or `insufficient_balance`.
@@ -50,6 +51,25 @@ module ListoDelivery
       # @return [String]
       def request_id
         read("request_id")
+      end
+
+      # Facts to branch on, present only on the codes whose page says so and absent from every other error.
+      # @return [Models::Error::Details, nil]
+      def details
+        read("details")
+      end
+
+      # Facts to branch on, present only on the codes whose page says so and absent from every other error.
+      class Details < Model
+        TYPES = {
+          "status" => nil
+        }.freeze
+
+        # The order's status now (an `Order` `status`).
+        # @return [String, nil]
+        def status
+          read("status")
+        end
       end
     end
   end

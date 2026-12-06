@@ -1,10 +1,11 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.58.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 require_relative "api_version"
 require_relative "models/webhook_event"
+require_relative "models/accept_order_request"
 require_relative "models/balance"
 require_relative "models/cancel_delivery_request"
 require_relative "models/card_onboarding_link"
@@ -36,12 +37,14 @@ require_relative "models/manifest"
 require_relative "models/manifest_item"
 require_relative "models/order"
 require_relative "models/order_list"
+require_relative "models/order_snapshot"
 require_relative "models/order_status_changed"
 require_relative "models/order_status_changed_event"
 require_relative "models/owner_invitation"
 require_relative "models/ping"
 require_relative "models/quote"
 require_relative "models/refund_delivery_request"
+require_relative "models/reject_order_request"
 require_relative "models/request_log"
 require_relative "models/request_log_detail"
 require_relative "models/request_log_list"

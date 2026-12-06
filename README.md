@@ -101,9 +101,9 @@ end
 
 ## Idempotency
 
-`deliveries.create`, `deliveries.refund`, `stores.create`, `stores.reactivate_plan`
-and `stores.cancel_plan` (the operations whose schema declares the
-`Idempotency-Key` header) accept `idempotency_key:`. Without one, a fresh UUID
+`deliveries.create`, `deliveries.refund`, `stores.create`, `stores.reactivate_plan`,
+`stores.cancel_plan`, `orders.accept` and `orders.reject` (the operations whose schema
+declares the `Idempotency-Key` header) accept `idempotency_key:`. Without one, a fresh UUID
 is sent per call and reused only by that call's own retries. No other
 operation sends the header, and passing `idempotency_key:` to one raises
 `ArgumentError` before any request (a body field really named that goes inside

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.57.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.58.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -214,6 +214,7 @@ module ListoDelivery
 
       class Line < Model
         TYPES = {
+          "id" => nil,
           "name" => nil,
           "quantity" => nil,
           "options" => ["array", nil],
@@ -223,6 +224,12 @@ module ListoDelivery
           "line_total_cents" => nil,
           "offer_discount_cents" => nil
         }.freeze
+
+        # The line's id, `oln_` prefixed.
+        # @return [String, nil]
+        def id
+          read("id")
+        end
 
         # The dish's name as it was when the order was placed.
         # @return [String]
