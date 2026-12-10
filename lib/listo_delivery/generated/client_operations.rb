@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.58.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.59.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -14,6 +14,11 @@ module ListoDelivery
     # @return [Resources::CardOnboarding]
     def card_onboarding
       @card_onboarding ||= Resources::CardOnboarding.new(self)
+    end
+
+    # @return [Resources::Categories]
+    def categories
+      @categories ||= Resources::Categories.new(self)
     end
 
     # @return [Resources::ConnectRequests]
@@ -44,6 +49,11 @@ module ListoDelivery
     # @return [Resources::Orders]
     def orders
       @orders ||= Resources::Orders.new(self)
+    end
+
+    # @return [Resources::Products]
+    def products
+      @products ||= Resources::Products.new(self)
     end
 
     # @return [Resources::Quotes]

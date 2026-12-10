@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.58.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.59.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -29,7 +29,8 @@ module ListoDelivery
         "created_at" => nil,
         "plan" => ["model", "Store::Plan"],
         "add_ons" => ["model", "Store::AddOns"],
-        "order_value_limits" => ["model", "Store::OrderValueLimits"]
+        "order_value_limits" => ["model", "Store::OrderValueLimits"],
+        "menu_editable" => nil
       }.freeze
 
       # The store id, `st_` prefixed.
@@ -159,6 +160,12 @@ module ListoDelivery
       # @return [Models::Store::OrderValueLimits]
       def order_value_limits
         read("order_value_limits")
+      end
+
+      # Whether this store is eligible for menu writes by its owner and its account: `POST /v1/stores/{id}/products` and `/product_updates`.
+      # @return [Boolean]
+      def menu_editable
+        read("menu_editable")
       end
 
       # The store's Plan Listo, or `null` when the store needs no plan: a test store, or a live store created before Plan Listo existed, which...
