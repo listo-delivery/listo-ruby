@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.60.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.61.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -39,6 +39,11 @@ module ListoDelivery
     # @return [Resources::Events]
     def events
       @events ||= Resources::Events.new(self)
+    end
+
+    # @return [Resources::Handoffs]
+    def handoffs
+      @handoffs ||= Resources::Handoffs.new(self)
     end
 
     # @return [Resources::Ledger]

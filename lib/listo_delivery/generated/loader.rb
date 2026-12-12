@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.60.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.61.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 require_relative "api_version"
@@ -13,6 +13,8 @@ require_relative "models/card_status"
 require_relative "models/category"
 require_relative "models/category_list"
 require_relative "models/connect_request"
+require_relative "models/conversation_handed_to_person_event"
+require_relative "models/conversation_handoff_ended_event"
 require_relative "models/courier_ping"
 require_relative "models/create_connect_request_request"
 require_relative "models/create_connection_request"
@@ -35,6 +37,8 @@ require_relative "models/delivery_updated_event"
 require_relative "models/error"
 require_relative "models/error_response"
 require_relative "models/event_list"
+require_relative "models/handoff"
+require_relative "models/handoff_list"
 require_relative "models/ledger_entry"
 require_relative "models/ledger_entry_list"
 require_relative "models/manifest"
@@ -84,6 +88,7 @@ require_relative "resources/connect_requests"
 require_relative "resources/connections"
 require_relative "resources/deliveries"
 require_relative "resources/events"
+require_relative "resources/handoffs"
 require_relative "resources/ledger"
 require_relative "resources/orders"
 require_relative "resources/products"

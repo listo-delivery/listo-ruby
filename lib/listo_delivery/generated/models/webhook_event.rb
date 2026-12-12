@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.60.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.61.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -17,6 +17,8 @@ module ListoDelivery
 
       # type value => class name.
       VARIANTS = {
+        "conversation.handed_to_person" => "ConversationHandedToPersonEvent",
+        "conversation.handoff_ended" => "ConversationHandoffEndedEvent",
         "delivery.courier_location" => "DeliveryCourierLocationEvent",
         "delivery.created" => "DeliveryCreatedEvent",
         "delivery.message_skipped" => "DeliveryMessageSkippedEvent",
