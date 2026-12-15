@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.62.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.63.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -22,6 +22,7 @@ module ListoDelivery
         "customer_fee_cents" => nil,
         "incentive_cents" => nil,
         "tip_cents" => nil,
+        "tip_iva_cents" => nil,
         "order_protection_cents" => nil,
         "currency" => nil,
         "quote_id" => nil,
@@ -139,6 +140,12 @@ module ListoDelivery
       # @return [Integer]
       def tip_cents
         read("tip_cents")
+      end
+
+      # The IVA charged on `incentive_cents` plus `tip_cents`, in Mexican peso cents: 16% on top of each, taken from the same balance with them,...
+      # @return [Integer]
+      def tip_iva_cents
+        read("tip_iva_cents")
       end
 
       # The order protection charged on this delivery, in Mexican peso cents: 2% of `order_value_cents` plus 16% IVA on an order above $1,000 (a...
