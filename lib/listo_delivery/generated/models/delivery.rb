@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.63.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -24,6 +24,7 @@ module ListoDelivery
         "tip_cents" => nil,
         "tip_iva_cents" => nil,
         "order_protection_cents" => nil,
+        "order_protection_paid_from" => nil,
         "currency" => nil,
         "quote_id" => nil,
         "pickup" => ["model", "Delivery::Pickup"],
@@ -152,6 +153,13 @@ module ListoDelivery
       # @return [Integer]
       def order_protection_cents
         read("order_protection_cents")
+      end
+
+      # Which pocket paid this delivery's order protection (`order_protection_cents`), decided when the delivery is created and never changed...
+      # One of: "balance", "card_payment", nil.
+      # @return [String, nil]
+      def order_protection_paid_from
+        read("order_protection_paid_from")
       end
 
       # One of: "MXN".
