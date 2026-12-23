@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.65.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -25,6 +25,7 @@ module ListoDelivery
         "access_tier" => nil,
         "markup_cents" => nil,
         "billing" => nil,
+        "customer_whatsapp_enabled" => nil,
         "test" => nil,
         "created_at" => nil,
         "plan" => ["model", "StoreEventData::Plan"],
@@ -134,6 +135,12 @@ module ListoDelivery
         read("billing")
       end
 
+      # Whether Listo sends this store's customers WhatsApp updates while a trip is under way, from Listo's own number.
+      # @return [Boolean, nil]
+      def customer_whatsapp_enabled
+        read("customer_whatsapp_enabled")
+      end
+
       # @return [Boolean]
       def test
         read("test")
@@ -144,13 +151,13 @@ module ListoDelivery
         read("created_at")
       end
 
-      # The store's Plan Listo, or `null` when the store needs no plan: a test store, or a live store created before Plan Listo existed, which...
+      # The store's plan (Plan Listo, or another plan on an account with earlier terms), or `null` when the store needs no plan: a test store, or a...
       # @return [Models::StoreEventData::Plan, nil]
       def plan
         read("plan")
       end
 
-      # The store's paid add-ons, or `null` when the store cannot hold any.
+      # The store's paid add-ons, or `null` when the store has none.
       # @return [Models::StoreEventData::AddOns, nil]
       def add_ons
         read("add_ons")
@@ -168,7 +175,7 @@ module ListoDelivery
         read("menu_editable")
       end
 
-      # The store's Plan Listo, or `null` when the store needs no plan: a test store, or a live store created before Plan Listo existed, which...
+      # The store's plan (Plan Listo, or another plan on an account with earlier terms), or `null` when the store needs no plan: a test store, or a...
       class Plan < Model
         TYPES = {
           "status" => nil,
@@ -259,7 +266,7 @@ module ListoDelivery
         end
       end
 
-      # The store's paid add-ons, or `null` when the store cannot hold any.
+      # The store's paid add-ons, or `null` when the store has none.
       class AddOns < Model
         TYPES = {
           "customer_whatsapp" => ["model", "StoreAddOn"],

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.65.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -247,7 +247,7 @@ module ListoDelivery
         read("proofs")
       end
 
-      # What the customer rated the FOOD, for a store with the `ratings` add-on.
+      # What the customer rated the FOOD, or null when there is no rating of the food, so the key is always there.
       # @return [Models::Delivery::Rating, nil]
       def rating
         read("rating")
@@ -792,7 +792,7 @@ module ListoDelivery
         end
       end
 
-      # What the customer rated the FOOD, for a store with the `ratings` add-on.
+      # What the customer rated the FOOD, or null when there is no rating of the food, so the key is always there.
       class Rating < Model
         TYPES = {
           "food_stars" => nil,

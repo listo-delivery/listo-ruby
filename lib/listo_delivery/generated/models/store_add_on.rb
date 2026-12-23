@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.65.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
   module Models
-    # One paid add-on of a store and where it stands.
+    # One paid add-on of a store that holds add-ons, and where it stands.
     class StoreAddOn < Model
       TYPES = {
         "status" => nil,

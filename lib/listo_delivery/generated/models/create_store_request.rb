@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.65.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -21,7 +21,8 @@ module ListoDelivery
         "markup_cents" => nil,
         "external_id" => nil,
         "owner_email" => nil,
-        "branch_of" => nil
+        "branch_of" => nil,
+        "customer_whatsapp_enabled" => nil
       }.freeze
 
       # @return [String]
@@ -76,7 +77,7 @@ module ListoDelivery
         read("default_business_fee_share")
       end
 
-      # What the store gets besides the API.
+      # What the store gets besides the API: nothing (`api_only`, the default), its own balance (`wallet`), or the whole Listo console too (`full`).
       # One of: "api_only", "wallet", "full".
       # @return [String, nil]
       def access_tier
@@ -105,6 +106,12 @@ module ListoDelivery
       # @return [String, nil]
       def branch_of
         read("branch_of")
+      end
+
+      # Whether Listo sends this store's customers its WhatsApp updates.
+      # @return [Boolean, nil]
+      def customer_whatsapp_enabled
+        read("customer_whatsapp_enabled")
       end
     end
   end

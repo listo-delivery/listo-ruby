@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED from Listo's API definition (API 1.64.0). Do not edit by hand:
+# GENERATED from Listo's API definition (API 1.65.0). Do not edit by hand:
 # this file is rewritten whenever the SDK is regenerated.
 
 module ListoDelivery
@@ -20,6 +20,7 @@ module ListoDelivery
         "access_tier" => nil,
         "markup_cents" => nil,
         "external_id" => nil,
+        "customer_whatsapp_enabled" => nil,
         "add_ons" => ["model", "UpdateStoreRequest::AddOns"]
       }.freeze
 
@@ -74,7 +75,7 @@ module ListoDelivery
         read("default_business_fee_share")
       end
 
-      # What the store gets besides the API.
+      # What the store gets besides the API: nothing (`api_only`), its own balance (`wallet`), or the whole Listo console too (`full`).
       # One of: "api_only", "wallet", "full".
       # @return [String, nil]
       def access_tier
@@ -92,13 +93,19 @@ module ListoDelivery
         read("external_id")
       end
 
-      # Add-ons to switch on (`true`) or off (`false`).
+      # Turns the WhatsApp updates to this store's customers off (`false`) or on (`true`), on the stores created by an account on the December 22,...
+      # @return [Boolean, nil]
+      def customer_whatsapp_enabled
+        read("customer_whatsapp_enabled")
+      end
+
+      # Only for a store that holds add-ons (its `add_ons` is an object).
       # @return [Models::UpdateStoreRequest::AddOns, nil]
       def add_ons
         read("add_ons")
       end
 
-      # Add-ons to switch on (`true`) or off (`false`).
+      # Only for a store that holds add-ons (its `add_ons` is an object).
       class AddOns < Model
         TYPES = {
           "customer_whatsapp" => nil,
